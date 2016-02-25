@@ -5,10 +5,10 @@ Every title in the documentation makes reference to a section in the main config
 ## POPULATION
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **size**| Number of individuals of every population |  - |
-| **sensors** | TODO | - |
+| **size**| Number of individuals of every population | integer |
+| **sensors** | Number of inputs for control laws | integer |
 | **sensor_spec** | TODO | - |
-| **controls** | TODO | - |
+| **controls** | Number of control laws | integer |
 | **sensor_prob** | TODO | - |
 | **leaf_prob** | TODO | - |
 | **range**|  TODO | - |
@@ -22,15 +22,15 @@ Every title in the documentation makes reference to a section in the main config
 ## GP
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **maxdepth** | TODO | - |
-| **maxdepthfirst** | TODO | - |
-| **mindepth** | TODO | - |
-| **mutmindepth** | TODO | - |
-| **mutmaxdepth** | TODO | - |
-| **mutsubtreemindepth** | TODO | - |
-| **generation_method** | TODO | - |
-| **gaussigma** | TODO | - |
-| **ramp** | TODO | - |
+| **maxdepth** | Maximum depth of all individuals | integer |
+| **maxdepthfirst** | Maximum depth of individuals in first generation | integer |
+| **mindepth** | Minimum depth of individuals before simplification | integer |
+| **mutmindepth** | Minimum depth at which a node is selected for mutation or crossover | integer |
+| **mutmaxdepth** | Maximum depth at which a mode is selected for mutation or crossover | integer |
+| **mutsubtreemindepth** | Minimum depth of a subtree for crossover | integer |
+| **generation_method** | Choose the way the individuals will be created | fixed_maxdepthfirst, mixed_ramped_gauss, random_maxdepthfirst, full_maxdepthfirst, mixed_maxdepthfirst, mixed_ramped_even |
+| **gaussigma** | Standard deviaton for the gaussian distribution (if mixed_ramped_gauss is used) | float |
+| **ramp** | TODO | Range of tree depth to be sued in ramped generation methods | array |
 | **maxtries** | TODO | - |
 | **mutation_types** | TODO | - |
 
@@ -52,8 +52,8 @@ Every title in the documentation makes reference to a section in the main config
 ## EVALUATOR
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **evaluation_method** | TODO | - |
-| **evaluation_function** | TODO | - |
+| **evaluation_method** | Dictates the way the evaluation of the individuals will be made | test, mfile_multi, mfile_standalone |
+| **evaluation_function** | Dynamically choose the function of evaluation to be used | arduino, toy_problem (for the moment) |
 | **indfile** | TODO | - |
 | **Jfile** | TODO | - |
 | **exchangedir** | TODO | - |
