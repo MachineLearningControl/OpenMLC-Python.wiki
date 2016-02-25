@@ -3,8 +3,8 @@ Every title in the documentation makes reference to a section in the main config
 
 
 ## POPULATION
-| Parameter        | Description           |Range of Values|
-|:-------------------:|:-----------------------|:-----------:|
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
 | **size**| Number of individuals of every population |  - |
 | **sensors** | TODO | - |
 | **sensor_spec** | TODO | - |
@@ -20,8 +20,8 @@ Every title in the documentation makes reference to a section in the main config
 
 
 ## GP
-| Parameter        | Description           |Range of Values|
-|:-------------------:|:-----------------------|:------------:|
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
 | **maxdepth** | TODO | - |
 | **maxdepthfirst** | TODO | - |
 | **mindepth** | TODO | - |
@@ -36,8 +36,8 @@ Every title in the documentation makes reference to a section in the main config
 
 
 ## OPTIMIZATION
-| Parameter        | Description           |Range of Values|
-|:-------------------:|:-----------------------|:------------:|
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
 | **elitism** | TODO | - |
 | **probrep** | TODO | - |
 | **probmut** | TODO | - |
@@ -50,8 +50,8 @@ Every title in the documentation makes reference to a section in the main config
 
 
 ## EVALUATOR
-| Parameter        | Description           |Range of Values|
-|:-------------------:|:-----------------------|:------------:|
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
 | **evaluation_method** | TODO | - |
 | **evaluation_function** | TODO | - |
 | **indfile** | TODO | - |
@@ -70,17 +70,21 @@ Every title in the documentation makes reference to a section in the main config
 | **problem_variables.gamma** | TODO
 
 ## BEHAVIOUR
-* **save :** TODO
-* **saveincomplete :** TODO
-* **verbose :** TODO
-* **fgen :** TODO
-* **savedir :** TODO
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
+| **save** | TODO | - |
+| **saveincomplete** | TODO
+| **verbose** | TODO | - |
+| **fgen** | TODO | - |
+| **savedir** | TODO | - |
 
 
 ## ARDUINO
-* **baudrate :** TODO
-* **port:** TODO
-* **command_opcode :** TODO
-* **wait_period :** TODO
-* **read_timeout :** TODO
-* **read_retries :** TODO
+| Parameter| Description|Range of Values|
+|:---------:|:-----------|:------------:|
+| **baudrate** | TODO | - |
+| **port** | TODO | - |
+| **command_opcode** | TODO | - |
+| **wait_period** | TODO | - |
+| **read_timeout** | TODO | - |
+| **read_retries** | TODO | - |
