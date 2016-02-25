@@ -5,7 +5,7 @@ Every title in the documentation makes reference to a section in the main config
 ## POPULATION
 * **size**: Number of individuals of every population  
 * **sensors:**  TODO
-* **sensor_spec:** 0
+* **sensor_spec:** TODO
 * **controls :** TODO
 * **sensor_prob :** TODO
 * **leaf_prob :** TODO
@@ -49,13 +49,16 @@ Every title in the documentation makes reference to a section in the main config
 * **Jfile :** TODO
 * **exchangedir :** TODO
 * **evaluate_all :** TODO
-* **ev_again_best :** TODO
-* **ev_again_nb :** TODO
-* **ev_again_times :** TODO
-* **artificialnoise :** TODO
+* **ev_again_best :** Boolean value which indicates if a population has to be reevaluated before evolve it.
+  * Valid values: true, false
+* **ev_again_nb :** TODO (I don't really know what this param does :()
+* **ev_again_times :** Number of times a population will be evaluated if *ev_again_best* is true.
+* **artificialnoise :** Noise added to the function to the problem to be solved
+  * Valid Values: 0, 1 
 * **execute_before_evaluation :** TODO
-* **badvalue :** TODO
-* **badvalues_elim :** TODO
+* **badvalue :** Threshold that indicates when an individual has to be eliminated. This value can be expressed in scientific notation (e.g. 1e36)
+* **badvalues_elim :** Tell in which populations the app must eliminate bad values. 
+  * Valid values: first, all
 * **preevaluation :** TODO
 * **preev_function :** TODO
 * **problem_variables.gamma :** TODO
