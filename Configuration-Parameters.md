@@ -4,7 +4,7 @@ Every title in the documentation makes reference to a section in the main config
 
 ## POPULATION
 | Parameter| Description|Range of Values|
-|:---------:|:-----------|:------------:|
+|:---------:|:-------------------------|:--------------------:|
 | **size**| Number of individuals of every population | integer |
 | **sensors** | Number of inputs for control laws | integer |
 | **sensor_spec** | TODO | - |
@@ -21,7 +21,7 @@ Every title in the documentation makes reference to a section in the main config
 
 ## GP
 | Parameter| Description|Range of Values|
-|:---------:|:-----------|:------------:|
+|:---------:|:---------------------------|:------------------------------:|
 | **maxdepth** | Maximum depth of all individuals | integer |
 | **maxdepthfirst** | Maximum depth of individuals in first generation | integer |
 | **mindepth** | Minimum depth of individuals before simplification | integer |
@@ -30,7 +30,7 @@ Every title in the documentation makes reference to a section in the main config
 | **mutsubtreemindepth** | Minimum depth of a subtree for crossover | integer |
 | **generation_method** | Choose the way the individuals will be created | fixed_maxdepthfirst, mixed_ramped_gauss, random_maxdepthfirst, full_maxdepthfirst, mixed_maxdepthfirst, mixed_ramped_even |
 | **gaussigma** | Standard deviaton for the gaussian distribution (if mixed_ramped_gauss is used) | float |
-| **ramp** | TODO | Range of tree depth to be sued in ramped generation methods | array |
+| **ramp** | Range of tree depth to be sued in ramped generation methods | array |
 | **maxtries** | TODO | - |
 | **mutation_types** | TODO | - |
 
@@ -38,14 +38,14 @@ Every title in the documentation makes reference to a section in the main config
 ## OPTIMIZATION
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **elitism** | TODO | - |
-| **probrep** | TODO | - |
-| **probmut** | TODO | - |
-| **probcro** | TODO | - |
-| **selectionmethod** | TODO | - |
-| **tournamentsize** | TODO | - |
-| **lookforduplicates** | TODO | - |
-| **simplify** | TODO | - |
+| **elitism** | Number of individuals selected by elitism  | integer |
+| **probrep** | Replication probability | float |
+| **probmut** | Mutation probability | float |
+| **probcro** | Crossover probability | float |
+| **selectionmethod** | Method by which the individuals are selected | tournament, fitness_proportional, pareto |
+| **tournamentsize** | Number of individuals that enter each tournament | integer |
+| **lookforduplicates** | Boolean value that remove duplicates in the same generation | 0, 1 |
+| **simplify** | Boolean value that simplify LISP expressions using rules and actions coded in opset | 0, 1 |
 | **cascade**  | TODO | - |
 
 
