@@ -11,9 +11,9 @@ Every title in the documentation makes reference to a section in the main config
 | **controls** | Number of control laws | integer |
 | **sensor_prob** | TODO | - |
 | **leaf_prob** | TODO | - |
-| **range**|  TODO | - |
-| **precision** | TODO | - |
-| **opsetrange** | TODO | - |
+| **range**| Absolute value of minimum and maximum of generated constans | integer |
+| **precision** | Precision of ASCII written numbers | 1-20 |
+| **opsetrange** | Index of operations to use | 1(+), 2(-), 3(*), 4(/), 5(sin), 6(cos), 7(log), 8(exp), 9(tanh) |
 | **formal** | TODO | - |
 | **end_character** | TODO | - |
 | **individual_type** | TODO | - |
@@ -54,37 +54,37 @@ Every title in the documentation makes reference to a section in the main config
 |:---------:|:-----------|:------------:|
 | **evaluation_method** | Dictates the way the evaluation of the individuals will be made | test, mfile_multi, mfile_standalone |
 | **evaluation_function** | Dynamically choose the function of evaluation to be used | arduino, toy_problem (for the moment) |
-| **indfile** | TODO | - |
-| **Jfile** | TODO | - |
-| **exchangedir** | TODO | - |
+| **indfile** | Name of the file where an external evaluator reads the individual | string |
+| **Jfile** | Name of the file where an external evaluator returns the cost | string |
+| **exchangedir** | Path for indfile and Jfile | string |
 | **evaluate_all** | TODO | - |
 | **ev_again_best** | Boolean value which indicates if a population has to be reevaluated before evolve it. | true, false | 
 | **ev_again_nb** | TODO (I don't really know what this param does :() | - |
 | **ev_again_times** | Number of times a population will be evaluated if *ev_again_best* is true. | Integer |
 | **artificialnoise** | Noise added to the function to the problem to be solved | 0,1 |
 | **execute_before_evaluation** | TODO | - |
-| **badvalue** | Threshold that indicates when an individual has to be eliminated. This value can be expressed in scientific notation (e.g. 1e36) | double |
-| **badvalues_elim** | Tell in which populations the app must eliminate bad values.  | first, all |
+| **badvalue** | cost value attributed to evaluation failures.Legal individuals with cost higher than badvalues has its cost changed to badvalue. This value can be expressed in scientific notation (e.g. 1e36) | double |
+| **badvalues_elim** | Tell in which populations individuals with bad values must be eliminated | none, first, all |
 | **preevaluation** | TODO | - |
 | **preev_function** | TODO | - |
-| **problem_variables.gamma** | TODO
 
 ## BEHAVIOUR
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **save** | TODO | - |
-| **saveincomplete** | TODO
-| **verbose** | TODO | - |
+| **save** | If set on 1, saves the MLC object in 'mlc_be' before evaluation and in 'mlc_ae' after evaluation. Boolean value | 0, 1 |
+| **saveincomplete** | TODO | - |
 | **fgen** | TODO | - |
-| **savedir** | TODO | - |
+| **savedir** | If set on 1, will trigger a display of the best individual has defined in the problem function | - |
 
 
 ## ARDUINO
+This parameters are used by the evaluation method 'arduino'
+
 | Parameter| Description|Range of Values|
 |:---------:|:-----------|:------------:|
-| **baudrate** | TODO | - |
-| **port** | TODO | - |
-| **command_opcode** | TODO | - |
-| **wait_period** | TODO | - |
-| **read_timeout** | TODO | - |
-| **read_retries** | TODO | - |
+| **baudrate** | Baudrate of the Serial port | 9600, 115200 |
+| **port** | Port where the Arduino was mounted. Use the command dmesg to get this value | /dev/ttyACM0, /dev/USB0, etc |
+| **command_opcode** | Opcode of the command sent by the arduino function. Opcode dos activate timeouts and retries | 1, 2 |
+| **wait_period** | Time the arduino will wait after a comand is received to send a response | integer (milisencods) |
+| **read_timeout** | Time the Python serial port will wait for a response | integer (miliseconds) |
+| **read_retries** | Amount of times the arduino function will try to resend a command | integer |
