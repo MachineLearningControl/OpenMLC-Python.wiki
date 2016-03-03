@@ -1,6 +1,10 @@
 # Configuration Parameters
 Every title in the documentation makes reference to a section in the main config file: 
 
+## LOGGING
+| Parameter| Description|Range of Values|
+|:---------:|:-------------------------|:--------------------:|
+|**logmode**|Log configuration used by MLC| root, testing, file, console, (...customs)|
 
 ## POPULATION
 | Parameter| Description|Range of Values|
