@@ -17,7 +17,7 @@ Every title in the documentation makes reference to a section in the main config
 | **sensor_prob** | Probability of create a sensor-based operation | integer (0 to 1) |
 | **leaf_prob** | Probability of create a leaf node | integer (0 to 1) |
 | **range**| Absolute value of minimum and maximum of generated constans | integer |
-| **precision** | Precision of ASCII written numbers | 1-20 |
+| **precision** | Decimal precision of generated constantes | 1-20 |
 | **opsetrange** | Index of operations to use | 1(+), 2(-), 3(*), 4(/), 5(sin), 6(cos), 7(log), 8(exp), 9(tanh) |
 | **formal** | TODO | - |
 | **end_character** | TODO | - |
