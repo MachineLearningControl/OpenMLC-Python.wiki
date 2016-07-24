@@ -11,7 +11,9 @@ Every title in the documentation makes reference to a section in the main config
 |:---------:|:-------------------------|:--------------------:|
 | **size**| Number of individuals of every population | integer |
 | **sensors** | Number of inputs for control laws | integer |
-| **sensor_spec** | TODO | - |
+| **sensor_spec** | If true, sensors' indexes are retrieved from the parameter *sensor_list*. If False,
+sensors' indexes will be completed in an autonumeric form | boolean |
+| ** sensor_list ** | Set the sensor indexes for the sensors set in the LISP regressive tree function  | integer (list) | 
 | **controls** | Number of control laws | integer |
 | **sensor_prob** | TODO | - |
 | **leaf_prob** | TODO | - |
