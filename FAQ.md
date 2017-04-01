@@ -7,4 +7,4 @@ This is something usual in any Python project. The first time Python execute a p
 TODO: Explain how to use the logs properly
 
 ### MLC crash without displaying any Window Error Message. What do I do?
-There are multiple reasons to explain this behaviour. This could be a configuration problem, an installation problem or just a bug. The first thing you ought to do is to check for errors in the MLC logs. If you still can't figure out what's wrong, we recommend to open an [issue](https://github.com/Ezetowers/MLC/issues) explaining the problem and the steps to reproduce it. If it's possible, upload the MLC Experiment 
+There are multiple reasons to explain this behaviour. This could be a configuration problem, an installation problem or just a bug. The first thing you ought to do is to check for errors in the MLC logs. If you still can't figure out what's wrong, we recommend to open an [issue](https://github.com/Ezetowers/MLC/issues) explaining the problem and the steps to reproduce it. If it's possible, upload the MLC Experiment and logs relevant to the issue
