@@ -12,4 +12,5 @@ Once the user has configurated a workspace, the **MLC Manager** screen will be d
 ![](https://github.com/Ezetowers/MLC/releases/download/v0.0.1/mlc_workspace_config.png)
 
 ## Experiments Manipulation
-TODO
+The picture below shows the main window of the **MLC Manager**. The manager give the user lots of options to manipulate the experiments as 
+![](https://github.com/Ezetowers/MLC/releases/download/v0.0.1/mlc_experiment_workspace.png)
