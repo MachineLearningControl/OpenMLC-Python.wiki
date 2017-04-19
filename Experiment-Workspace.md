@@ -18,8 +18,8 @@ The picture below shows the main window of the **MLC Manager**. The manager cont
 * **Generations:** Amount of generations that have been evolved
 * **Individuals:** Amount of Individuals created. Take into consideration that an Individual can appear in more than one generation
 * **Individuals Per Generation**: Amount of Individuals in every generation. This value is chosen at the beginning of an experiment.
-* **Best Individual ID**: ID in the database of the best Individual in the last generation evolved
-* **Best Individual Value**: Mathematical expression of the best individual of the last generations. This is maybe the most valuable parameter to be shown since it gives the user the idea of the result of the experiment selected
+* **Best Individual ID**: Identifier in the database of the best Individual in the last generation evolved
+* **Best Individual Value**: Mathematical expression of the last generation's best individual. This is maybe the most valuable parameter to be shown since it gives the user the idea of the result of the experiment selected
  
 ![MLC Manager](https://github.com/Ezetowers/MLC/releases/download/v0.0.1/mlc_experiment_workspace.png)
 
