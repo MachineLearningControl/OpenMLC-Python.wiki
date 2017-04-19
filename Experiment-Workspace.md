@@ -7,9 +7,9 @@ The first time **MLC** is executed, a DialogBox will be displayed asking for the
 
 
 ## Workspace Configuration
-Once the user has configurated a workspace, the **MLC Manager** screen will be displayed (This window is explained in detail in the following sectio). In this screen a menu is available to change the workspace to another location. The user will find this menu in the upper left part of the window, with the name MLC -> Edit Workspace Location
+Once the user has configurated a workspace, the **MLC Manager** screen will be displayed (This window is explained in detail in the following section). In this screen a menu is available to change the workspace to another location. The user will find this menu in the upper left part of the window, with the name MLC -> Edit Workspace Location as is illustrated in the image below
 
-
+![](https://github.com/Ezetowers/MLC/releases/download/v0.0.1/mlc_workspace_config.png)
 
 ## Experiments Manipulation
 TODO
