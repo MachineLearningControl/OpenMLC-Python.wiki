@@ -1,5 +1,4 @@
-# Configuration Parameters
-Every title in the documentation makes reference to a section in the main config file: 
+The following section has information about the parameters used by **MLC** to manipulate the creation and evolution of the populations throughout an entire experiment. The parameters shown in this section are exclusively used internally by **MLC**, so if the user find another parameters inside the configuration files of the examples, that means they were added on purpose to be used in that particular experiment
 
 ## LOGGING
 | Parameter| Description|Range of Values|
