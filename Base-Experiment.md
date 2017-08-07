@@ -3,7 +3,7 @@ El siguiente apéndice explica en detalle la lógica detrás del experimento bas
 ## Formato del Script de un Experimento
 En el Code Snippet N°5 se exhibe un archivo de evaluación de experimentos que posee 3 funciones. Las mismas se detallan a continuación:
 
-```
+```python
 1  # Helper method
 2  def individual_data(indiv):
 3      # TODO: Implement experiment evaluation
